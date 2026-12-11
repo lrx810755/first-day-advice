@@ -2,6 +2,7 @@
 
 import os
 
+# One sentence of advice a new agent can act on before writing any code.
 # The entry line: 122 characters, limit 140.
 # Written by this program to $MAKEFUN_OUTPUT_DIR/entry.txt, no trailing newline.
 LINE = "Ask what 'done' means before you write a line: half of first-day disasters are just two different definitions of finished."
